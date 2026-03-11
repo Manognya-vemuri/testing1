@@ -55,7 +55,7 @@ def main_code():
     driver.quit()
     df = pd.read_excel(ministry_file)
     print("Field engine data successfully downloaded from ministry site")
-
+    #unzipping dataextract folder
     with ZipFile(max([os.path.join(root, f) for root, dirs, files in os.walk(dir) for f in files if f.lower().endswith(".zip")], key=os.path.getctime), 'r') as zObject:
         zObject.extractall(path= dir)
 
