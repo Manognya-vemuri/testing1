@@ -73,6 +73,7 @@ def main_code():
 
     except:
         print("Ministry page format must have changed, please check")
+        print("git_test1")
     ministry_file = sorted([os.path.join(root, f) for root, dirs, files in os.walk(dir) for f in files if f.lower().endswith('.xlsx')], key=os.path.getctime, reverse=True)[:2]
     driver.quit()
     lic = pd.read_excel(ministry_file[0])
